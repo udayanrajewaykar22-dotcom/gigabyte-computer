@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course &amp; Service Enquiry | Gigabyte Computer (Est. 1996)</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS for the Enquiry Form -->
+    <style>
+        .enquiry-wrapper {
+            max-width: 780px;
+            margin: 10px auto 0 auto;
+        }
+
+        .form-card {
+            background-color: #FFFFFF;
+            padding: 42px 38px;
+            border: 2px solid #E2E8F0;
+            border-top: 6px solid #2563EB;
+            border-radius: 24px;
+            box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .form-header h2 {
+            color: #0F172A;
+            font-size: 32px;
+            margin-bottom: 6px;
+        }
+
+        .form-header p {
+            font-size: 14.5px;
+            color: #64748B;
+        }
+
+        .required {
+            color: #DC2626;
+            font-weight: 700;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 14px;
+            font-weight: 700;
+            color: #0F172A;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 15px;
+            color: #1E293B;
+            background-color: #F8FAFC;
+            border: 2px solid #CBD5E1;
+            border-radius: 12px;
+            padding: 12px 15px;
+            outline: none;
+            transition: border-color 0.25s ease,
+                        background-color 0.25s ease,
+                        box-shadow 0.25s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            background-color: #FFFFFF;
+            border-color: #2563EB;
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+        }
+
+        .form-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 26px;
+        }
+
+        .form-submit-btn {
+            flex: 2;
+            border: none;
+            cursor: pointer;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 16px;
+        }
+
+        .form-reset-btn {
+            flex: 1;
+            padding: 13px 24px;
+            background-color: #E2E8F0;
+            color: #0F172A;
+            border: none;
+            border-radius: 30px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.25s ease;
+        }
+
+        .form-reset-btn:hover {
+            background-color: #CBD5E1;
+        }
+
+        @media (max-width: 650px) {
+            .form-card {
+                padding: 28px 20px;
+            }
+            .form-grid,
+            .form-buttons {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header>
+        <div class="logo">
+            <img src="logo_gct_circle.png" alt="Gigabyte Computer Logo" class="logo-img">
+            <span>Gigabyte Computer</span>
+        </div>
+        <nav>
+             <a href="services.html" class="active">&larr; Back to Courses</a>
+        </nav>
+    </header>
+
+    <!-- Compact Hero Section -->
+    <section class="hero small">
+        <img src="computerlab.jpg" alt="Gigabyte Computer Lab" class="hero-bg">
+        <span class="hero-eyebrow">MKCL Authorized Learning Center (ALC)</span>
+        <h1>Student &amp; Service Enquiry Form</h1>
+        <p>Fill out the details below and our team in Ahilyanagar will get back to you with batch timings, fee details.</p>
+    </section>
+
+    <main>
+        <section class="enquiry-wrapper">
+            <div class="form-card">
+                <div class="form-header">
+                    <h2>Enquire Now</h2>
+                    <p>Fields marked with <span class="required">*</span> are required.</p>
+                </div>
+
+                <!-- Pure Frontend HTML Form -->
+                <form>
+                    <div class="form-grid">
+
+                        <!-- 1. Full Name -->
+                        <div class="form-group">
+                            <label for="fullname">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                        </div>
+
+                        <!-- 2. Phone Number -->
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="e.g., +91 98765 43210" required>
+                        </div>
+
+                        <!-- 3. Course Name -->
+                        <div class="form-group">
+                            <label for="course">Course Name <span class="required">*</span></label>
+                            <select id="course" name="course" required>
+                                <option value="" disabled selected>-- Select a Course --</option>
+                                <option value="MS-CIT">MS-CIT (Maharashtra State Certificate in IT)</option>
+                                <option value="Python Programming">Python Programming (MKCL KLiC)</option>
+                                <option value="C & Java Programming">C &amp; Java Programming (MKCL KLiC)</option>
+                                <option value="Tally Prime with GST">Tally Prime with GST (MKCL KLiC)</option>
+                                <option value="AutoCAD">AutoCAD 2D &amp; 3D Drafting (MKCL KLiC)</option>
+                                <option value="Computer Typing">Computer Typing (English &amp; Marathi)</option>
+                                <option value="Other MKCL Course">Other MKCL KLiC Course (250+ Library)</option>
+                            </select>
+                        </div>
+
+                        <!-- 4. Educational Qualification -->
+                        <div class="form-group">
+                            <label for="qualification">Educational Qualification <span class="required">*</span></label>
+                            <select id="qualification" name="qualification" required>
+                                <option value="" disabled selected>-- Select Qualification --</option>
+                                <option value="10th (SSC)">10th (SSC)</option>
+                                <option value="12th (HSC)">12th (HSC)</option>
+                                <option value="Diploma / ITI">Diploma / ITI</option>
+                                <option value="Undergraduate (Pursuing)">Undergraduate (Pursuing)</option>
+                                <option value="Graduate">Graduate (BA / BCom / BSc / BCA / BE)</option>
+                                <option value="Postgraduate">Postgraduate</option>
+                                <option value="Other">Working Professional / Other</option>
+                            </select>
+                        </div>
+
+                        <!-- 5. Reference -->
+                        <div class="form-group full-width">
+                            <label for="reference">Reference</label>
+                            <input type="text" id="reference" name="reference" placeholder="e.g., Friend / Past Student Name, Instagram, Walk-in">
+                        </div>
+
+                        <!-- 6. Address -->
+                        <div class="form-group full-width">
+                            <label for="address">Full Address <span class="required">*</span></label>
+                            <textarea id="address" name="address" rows="3" placeholder="Enter your area, landmark, and city" required></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn form-submit-btn">Submit Enquiry</button>
+                        <button type="reset" class="form-reset-btn">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <div class="back">
+            <a href="services.html">&larr; Back to Courses</a>
+        </div>
+    </main>
+
+    <!-- Contact Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Gigabyte Computer</h3>
+                <p>An MKCL Authorized Learning Center (ALC) offering 250+ certified courses, warranty-backed refurbished computers, and expert repair services since January 26, 1996.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">MKCL Courses</a></li>
+                    <li><a href="sales.html">Refurbished Sales</a></li>
+                    <li><a href="enquiry.html">Enquiry Form</a></li>
+                    <li><a href="#contact">Repairs &amp; Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>📍 <strong>Address:</strong> 201, Ambikanagar, Sachin Heights, Ahilyanagar, Maharashtra - 414005</p>
+                <p>📞 <strong>Phone:</strong> <a href="tel:+919422228010, +919370667060">+91 94222 28010, +919370667060</a></p>
+                <p>📸 <strong>Instagram:</strong> <a href="https://instagram.com" target="_blank">@gigabytecomputer</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 1996–2026 Gigabyte Computer | MKCL Authorized Learning Center. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

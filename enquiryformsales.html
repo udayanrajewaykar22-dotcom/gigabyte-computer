@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware &amp; Sales Enquiry | Gigabyte Computer (Est. 1996)</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS for the Hardware & Sales Enquiry Form -->
+    <style>
+        .enquiry-wrapper {
+            max-width: 780px;
+            margin: 10px auto 0 auto;
+        }
+
+        .form-card {
+            background-color: #FFFFFF;
+            padding: 42px 38px;
+            border: 2px solid #E2E8F0;
+            border-top: 6px solid #2563EB;
+            border-radius: 24px;
+            box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .form-header h2 {
+            color: #0F172A;
+            font-size: 32px;
+            margin-bottom: 6px;
+        }
+
+        .form-header p {
+            font-size: 14.5px;
+            color: #64748B;
+        }
+
+        .required {
+            color: #DC2626;
+            font-weight: 700;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+               .form-group {
+            display: flex;
+            flex-direction: column;
+            min-width: 0; }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 14px;
+            font-weight: 700;
+            color: #0F172A;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%; /* Forces input & textarea to stay strictly inside the card */
+            max-width: 100%;
+            box-sizing: border-box;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 15px;
+            color: #1E293B;
+            background-color: #F8FAFC;
+            border: 2px solid #CBD5E1;
+            border-radius: 12px;
+            padding: 12px 15px;
+            outline: none;
+            transition: border-color 0.25s ease,
+                        background-color 0.25s ease,
+                        box-shadow 0.25s ease;
+        }
+
+
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            background-color: #FFFFFF;
+            border-color: #2563EB;
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+        }
+
+        .form-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 26px;
+        }
+
+        .form-submit-btn {
+            flex: 2;
+            border: none;
+            cursor: pointer;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 16px;
+        }
+
+        .form-reset-btn {
+            flex: 1;
+            padding: 13px 24px;
+            background-color: #E2E8F0;
+            color: #0F172A;
+            border: none;
+            border-radius: 30px;
+            font-family: "Plus Jakarta Sans", sans-serif;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.25s ease;
+        }
+
+        .form-reset-btn:hover {
+            background-color: #CBD5E1;
+        }
+
+        @media (max-width: 650px) {
+            .form-card {
+                padding: 28px 20px;
+            }
+            .form-grid,
+            .form-buttons {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Minimal Header with Back to Sales Button -->
+    <header>
+        <div class="logo">
+            <img src="logo_gct_circle.png" alt="Gigabyte Computer Logo" class="logo-img">
+            <span>Gigabyte Computer</span>
+        </div>
+        <nav>
+            <a href="sales.html" class="active">&larr; Back to Sales</a>
+        </nav>
+    </header>
+
+    <!-- Compact Hero Section -->
+    <section class="hero small">
+        <img src="computerlab.jpg" alt="Gigabyte Computer Hardware" class="hero-bg">
+        <span class="hero-eyebrow">Warranty-Backed Tech • Custom Builds • Repairs</span>
+        <h1>Hardware &amp; Sales Enquiry Form</h1>
+        <p>Looking for a specific refurbished laptop, desktop PC, monitor, upgrade, or repair quote? Submit your requirements below.</p>
+    </section>
+
+    <main>
+        <section class="enquiry-wrapper">
+            <div class="form-card">
+                <div class="form-header">
+                    <h2>Product &amp; Service Enquiry</h2>
+                    <p>Fields marked with <span class="required">*</span> are required.</p>
+                </div>
+
+                <!-- Pure Frontend HTML Form -->
+                <form>
+                    <div class="form-grid">
+
+                        <!-- 1. Full Name -->
+                        <div class="form-group">
+                            <label for="fullname">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                        </div>
+
+                        <!-- 2. Phone Number -->
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="e.g., +91 98765 43210" required>
+                        </div>
+
+                        <!-- 3. Product Category -->
+                        <div class="form-group">
+                            <label for="category">Product / Service Category <span class="required">*</span></label>
+                            <select id="category" name="category" required>
+                                <option value="" disabled selected>-- Select a Category --</option>
+                                <option value="Refurbished Business Laptops">Refurbished Business Laptops</option>
+                                <option value="Desktops & Mini PCs">Student &amp; Office Desktop Sets / Mini PCs</option>
+                                <option value="LED & IPS Monitors">Refurbished LED &amp; IPS Monitors</option>
+                                <option value="SSD & RAM Upgrades">SSD Storage &amp; DDR3/DDR4 RAM Upgrades</option>
+                                <option value="Peripherals">Keyboards, Mice &amp; Webcams</option>
+                                <option value="Chargers & Accessories">Laptop Chargers, Batteries &amp; Cables</option>
+                                <option value="Laptop / PC Repair">Laptop &amp; Desktop Repair Service</option>
+                            </select>
+                        </div>
+
+                        <!-- 4. Budget / Quantity -->
+                        <div class="form-group">
+                            <label for="budget">Estimated Budget Range <span class="required">*</span></label>
+                            <select id="budget" name="budget" required>
+                                <option value="" disabled selected>-- Select Budget Range --</option>
+                                <option value="Under ₹5,000">Under ₹5,000 (Monitors / Upgrades / Accessories)</option>
+                                <option value="₹5,000 - ₹12,000">₹5,000 – ₹12,000 (Desktops / Monitors)</option>
+                                <option value="₹12,000 - ₹25,000">₹12,000 – ₹25,000 (Business Laptops / Workstations)</option>
+                                <option value="Above ₹25,000">Above ₹25,000 (MacBook Pro / High-End Systems)</option>
+                                <option value="Bulk / Office Order">Bulk / Office / Lab Order</option>
+                            </select>
+                        </div>
+
+                        <!-- 5. Specific Model / Specs -->
+                        <div class="form-group full-width">
+                            <label for="model">Preferred Model or Configuration</label>
+                            <input type="text" id="model" name="model" placeholder="e.g., Dell OptiPlex 3060 Tiny, MacBook Pro 16, HP Z27u G3, or 16GB RAM + 512GB SSD">
+                        </div>
+
+                        <!-- 6. Reference -->
+                        <div class="form-group full-width">
+                            <label for="reference">Reference</label>
+                            <input type="text" id="reference" name="reference" placeholder="e.g., Past Customer Name, Instagram, Google, Walk-in">
+                        </div>
+
+                        <!-- 7. Address -->
+                        <div class="form-group full-width">
+                            <label for="address">Full Address <span class="required">*</span></label>
+                            <textarea id="address" name="address" rows="3" placeholder="Enter your area, landmark, and city" required></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn form-submit-btn">Submit Hardware Enquiry</button>
+                        <button type="reset" class="form-reset-btn">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <div class="back">
+            <a href="sales.html">&larr; Back to Sales Categories</a>
+        </div>
+    </main>
+
+    <!-- Contact Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Gigabyte Computer</h3>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refurbished Desktops &amp; All-in-One PCs | Gigabyte Computer</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS for Product Image Slots & Cards -->
+    <style>
+        .product-img-box {
+            width: 100%;
+            height: 200px;
+            background-color: #F8FAFC;
+            border: 2px dashed #CBD5E1;
+            border-radius: 14px;
+            margin-bottom: 18px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #64748B;
+            font-size: 13px;
+            font-weight: 600;
+            text-align: center;
+            transition: border-color 0.3s ease, background-color 0.3s ease;
+        }
+
+        .service-card:hover .product-img-box {
+            border-color: #2563EB;
+            background-color: #EFF6FF;
+        }
+
+        .product-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .service-card:hover .product-img-box img {
+            transform: scale(1.05);
+        }
+
+        .img-placeholder-icon {
+            font-size: 32px;
+            margin-bottom: 6px;
+        }
+
+        .product-details-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            background-color: #F8FAFC;
+            border: 1.5px dashed #CBD5E1;
+            border-radius: 12px;
+            padding: 12px 14px;
+            margin-top: 16px;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #94A3B8;
+            font-size: 13px;
+            font-weight: 500;
+            margin-left: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Minimal Header with Back Button Only -->
+    <header>
+        <div class="logo">
+            <img src="logo_gct_circle.png" alt="Gigabyte Computer Logo" class="logo-img">
+            <span>Gigabyte Computer</span>
+        </div>
+        <nav>
+            <a href="sales.html" class="active">&larr; Back to Sales</a>
+        </nav>
+    </header>
+
+    <!-- Compact Hero Section -->
+    <section class="hero small">
+        <img src="computerlab.jpg" alt="Refurbished Desktop PCs" class="hero-bg">
+        <span class="hero-eyebrow">A++ &amp; A+++ Import Quality • Warranty Included</span>
+        <h1>Student &amp; Office Desktop Sets</h1>
+        <p>Compact Mini PCs, Small Form Factor (SFF) business desktops, and sleek All-in-One workstations—tested and ready for office, billing, coding, and study.</p>
+    </section>
+
+    <main>
+        <section>
+            <h2 class="section-title">Featured Refurbished Desktops</h2>
+            <div class="grid-3">
+
+                <!-- Product Card 1: Dell OptiPlex 3060 Tiny -->
+                <article class="service-card">
+                    <div>
+                        <!-- Replace <span> tags with <img src="optiplex3060.jpg" alt="Dell OptiPlex 3060 Tiny"> -->
+                        <div class="product-img-box">
+                           <img src="dell optiplex 3060 tiny.jpg.jpeg" alt="Dell OptiPlex 3060 Tiny PC">
+                        </div>
+
+                        <div class="service-top">
+                            <span class="course-tag">Tiny / Mini CPU • A++</span>
+                            <span class="course-icon">🖥️</span>
+                        </div>
+                        <h3>Dell OptiPlex 3060 Tiny – Mini PC</h3>
+                        <p><strong>Intel Core i7 (8th Gen)</strong> · <strong>16GB DDR4 RAM</strong> · <strong>512GB SSD</strong> · Ultra-compact Tiny Form Factor. A++ Refurbished—ideal for Office, Business, Online Work, Study &amp; Billing.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">3 Months</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">₹ ________</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product Card 2: Dell OptiPlex 3020 SFF -->
+                <article class="service-card">
+                    <div>
+                        <!-- Replace <span> tags with <img src="optiplex3020.jpg" alt="Dell OptiPlex 3020 SFF"> -->
+                        <div class="product-img-box">
+                            <img src="DELL3020.jpg" alt="Dell OptiPlex 3020  PC">
+                        </div>
+
+                        <div class="service-top">
+                            
+                        </div>
+                        <h3>Dell OptiPlex 3020 SFF – Business PC</h3>
+                        <p><strong>Intel Core i3 (4th Gen)</strong> · <strong>8GB DDR3 RAM</strong> · <strong>256GB SSD</strong> · Space-saving Small Form Factor. A+++ Import Quality—tested &amp; ready for Office, Business, Students &amp; Home.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">3 Months</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Offer Price</span>
+                            <span class="detail-value">₹7,700 <span class="old-price">₹8,500</span></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product Card 3: Lenovo ThinkCentre All-in-One 24 Gen 4 -->
+                <article class="service-card">
+                    <div>
+                        <!-- Replace <span> tags with <img src="thinkcentre-aio.jpg" alt="Lenovo ThinkCentre All-in-One 24 Gen 4"> -->
+                        <div class="product-img-box">
+                             <img src="lenovo thinkcentre all in one 24 gen 4.jpg.jpeg" alt="Lenovo Thinkcentre all in one">
+                        </div>
+
+                        <div class="service-top">
+                            <span class="course-tag">All-in-One Workstation</span>
+                            <span class="course-icon">🖥️</span>
+                        </div>
+                        <h3>Lenovo ThinkCentre All-in-One 24 Gen 4</h3>
+                        <p><strong>Intel Core i7 (6th Gen)</strong> · <strong>8GB DDR4 RAM</strong> · <strong>256GB SSD</strong> · <strong>23.8" Full HD IPS Anti-Glare Display (1920×1080)</strong> · Clean Tiny-in-One space-saving corporate design.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">3 Months</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">₹ ________</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Dedicated Enquiry Banner -->
+            <div class="catalog-banner">
+                <div class="banner-text">
+                    <span class="card-badge">Custom RAM / SSD &amp; Bulk Lab Setups</span>
+                    <h3>Enquire About Desktop Stock &amp; Monitor Combos</h3>
+                    <p>Need a complete desktop setup with monitor, keyboard, and mouse for your office, shop billing, or home study? Send us an enquiry today.</p>
+                </div>
+                <div class="banner-action">
+                    <a href="enquiryformsales.html" class="btn">Enquire Now &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="back">
+            <a href="sales.html">&larr; Back to Sales Categories</a>
+        </div>
+    </main>
+
+    <!-- Contact Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Gigabyte Computer</h3>
+                <p>An MKCL Authorized Learning Center (ALC) offering 250+ certified courses, warranty-backed refurbished computers, and expert repair services since January 26, 1996.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">MKCL Courses</a></li>
+                    <li><a href="sales.html">Refurbished Sales</a></li>
+                    <li><a href="enquiry.html">Enquiry Form</a></li>
+                    <li><a href="#contact">Repairs &amp; Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>📍 <strong>Address:</strong> 201, Ambikanagar, Sachin Heights, Ahilyanagar, Maharashtra - 414005</p>
+                <p>📞 <strong>Phone:</strong> <a href="tel:+919422228010">+91 94222 28010</a></p>
+                <p>📸 <strong>Instagram:</strong> <a href="https://instagram.com" target="_blank">@gigabytecomputer</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 1996–2026 Gigabyte Computer | MKCL Authorized Learning Center. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

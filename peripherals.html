@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboards, Mice &amp; Webcams | Gigabyte Computer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS for Product Image Slots & Cards -->
+    <style>
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+
+        .service-card {
+            background-color: #FFFFFF;
+            padding: 26px 22px;
+            border: 2px solid #E2E8F0;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                        box-shadow 0.35s ease,
+                        border-color 0.35s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: #2563EB;
+            box-shadow: 0 18px 36px rgba(37, 99, 235, 0.16);
+        }
+
+        .product-img-box {
+            width: 100%;
+            height: 200px;
+            background-color: #F8FAFC;
+            border: 2px dashed #CBD5E1;
+            border-radius: 14px;
+            margin-bottom: 18px;
+            padding: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #64748B;
+            font-size: 13px;
+            font-weight: 600;
+            text-align: center;
+            transition: border-color 0.3s ease, background-color 0.3s ease;
+        }
+
+        .service-card:hover .product-img-box {
+            border-color: #2563EB;
+            background-color: #EFF6FF;
+        }
+
+        .product-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .service-card:hover .product-img-box img {
+            transform: scale(1.05);
+        }
+
+        .product-details-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            background-color: #F8FAFC;
+            border: 1.5px dashed #CBD5E1;
+            border-radius: 12px;
+            padding: 12px 14px;
+            margin-top: 16px;
+        }
+
+        @media (max-width: 900px) {
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Minimal Header with Back Button Only -->
+    <header>
+        <div class="logo">
+            <img src="logo_gct_circle.png" alt="Gigabyte Computer Logo" class="logo-img">
+            <span>Gigabyte Computer</span>
+        </div>
+        <nav>
+            <a href="sales.html" class="active">&larr; Back to Sales</a>
+        </nav>
+    </header>
+
+    <!-- Compact Hero Section -->
+    <section class="hero small">
+        <img src="computerlab.jpg" alt="Computer Peripherals" class="hero-bg">
+        <span class="hero-eyebrow">Genuine Dell &amp; Zebronics Peripherals</span>
+        <h1>Keyboards, Mice &amp; Webcams</h1>
+        <p>Durable wired and wireless keyboards, precision optical mice, and Full HD webcams for typing practice, office productivity, and online meetings.</p>
+    </section>
+
+    <main>
+        <section>
+            <h2 class="section-title">Featured Peripherals</h2>
+            <div class="grid-3">
+
+                <!-- Product 1: Dell KB216 Wired Multimedia Keyboard -->
+                <article class="service-card">
+                    <div>
+                        <div class="product-img-box">
+                            <img src="dellwiredkey.jpg" alt="Dell KB216 Wired Multimedia Keyboard">
+                        </div>
+
+                        <div class="service-top">
+                            <span class="course-tag">Wired Keyboard</span>
+                            <span class="course-icon">⌨️</span>
+                        </div>
+                        <h3>Dell KB216 Wired Multimedia Keyboard</h3>
+                        <p><strong>Full-Size Chiclet Keys</strong> · Dedicated multimedia shortcut keys · Spill-resistant compact design · Plug-and-play USB connectivity—ideal for typing practice &amp; office desks.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">________</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">₹ ________</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2: Dell KB500 Wireless Keyboard -->
+                <article class="service-card">
+                    <div>
+                        <div class="product-img-box">
+                            <img src="dellwirelsskey.jpg" alt="Dell KB500 Wireless Keyboard">
+                        </div>
+
+                        <div class="service-top">
+                            <span class="course-tag">Wireless Keyboard</span>
+                            <span class="course-icon">⌨️</span>
+                        </div>
+                        <h3>Dell KB500 Wireless Keyboard</h3>
+                        <p><strong>2.4GHz Wireless Connectivity</strong> · Clutter-free full-size layout with numeric keypad · Quiet low-profile keys · Long battery life with 128-bit AES encryption.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">________</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">₹ ________</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3: Dell WM126 Wireless Mouse -->
+                <article class="service-card">
+                    <div>
+                        <div class="product-img-box">
+                            <img src="dellwirelessmouse.jpg" alt="Dell WM126 Wireless Mouse">
+                        </div>
+
+                        <div class="service-top">
+                            <span class="course-tag">Wireless Mouse</span>
+                            <span class="course-icon">🖱️</span>
+                        </div>
+                        <h3>Dell WM126 Wireless Mouse</h3>
+                        <p><strong>1000 DPI Optical Tracking</strong> · Reliable 2.4GHz RF nano USB receiver · Contoured ambidextrous shape for left or right hand · Up to 12-month battery life.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">________</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">₹ ________</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4: Dell Pro 3 Wired Mouse - MS116 -->
+                <article class="service-card">
+                    <div>
+                        <div class="product-img-box">
+                            <img src="dellwiremouse.jpg" alt="Dell Pro 3 Wired Mouse MS116">
+                        </div>
+
+                        <div class="service-top">
+                            <span class="course-tag">Wired Optical Mouse</span>
+                            <span class="course-icon">🖱️</span>
+                        </div>
+                        <h3>Dell Pro 3 Wired Mouse – MS116</h3>
+                        <p><strong>1000 DPI Precision Optical Sensor</strong> · Ergonomic comfort for all-day use · Smooth scroll wheel · Plug-and-play USB cable built for everyday reliability.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">________</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">₹ ________</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 5: Dell KM3322W Wireless Combo -->
+                <article class="service-card">
+                    <div>
+                        <div class="product-img-box">
+                            <img src="dell combo.jpg" alt="Dell KM3322W Wireless Keyboard and Mouse Combo">
+                        </div>
+
+                        <div class="service-top">
+                            <span class="course-tag">Wireless Combo</span>
+                                                        <span class="course-icon">⌨️</span>
+                        </div>
+                        <h3>Dell KM3322W Wireless Keyboard &amp; Mouse Combo</h3>
+                        <p><strong>Single 2.4GHz USB Receiver</strong> · Spill-resistant full-size keyboard + 1000 DPI wireless optical mouse · Anti-fade keycaps &amp; extended battery performance.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">________</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">₹ ________</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 6: Zeb-Live Pro (ZEB-IWC 1) -->
+                <article class="service-card">
+                    <div>
+                        <div class="product-img-box">
+                            <img src="Zebronnics webcam.jpg" alt="Zebronics Zeb-Live Pro Webcam">
+                        </div>
+
+                        <div class="service-top">
+                            <span class="course-tag">Full HD Webcam</span>
+                            <span class="course-icon">📷</span>
+                        </div>
+                        <h3>Zebronics Zeb-Live Pro (ZEB-IWC 1)</h3>
+                        <p><strong>Full HD 1080p Video @ 30fps</strong> · Built-in microphone · Auto white balance &amp; night vision support · Universal monitor clip—ideal for online classes &amp; Zoom calls.</p>
+                    </div>
+
+                    <div class="product-details-box">
+                        <div class="detail-slot">
+                            <span class="detail-label">Warranty</span>
+                            <span class="detail-value">________</span>
+                        </div>
+                        <div class="detail-slot">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">₹ ________</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Dedicated Enquiry Banner -->
+            <div class="catalog-banner">
+                <div class="banner-text">
+                    <span class="card-badge">Single Units &amp; Office Bulk Orders</span>
+                    <h3>Enquire About Peripherals &amp; Combo Pricing</h3>
+                    <p>Need keyboards, mice, or webcams for your home PC, office workstations, or computer lab? Send us an enquiry for instant availability.</p>
+                </div>
+                <div class="banner-action">
+                    <a href="enquiryformsales.html" class="btn">Enquire Now &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="back">
+            <a href="sales.html">&larr; Back to Sales Categories</a>
+        </div>
+    </main>
+
+    <!-- Contact Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Gigabyte Computer</h3>
+                <p>An MKCL Authorized Learning Center (ALC) offering 250+ certified courses, warranty-backed refurbished computers, and expert repair services since January 26, 1996.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">MKCL Courses</a></li>
+                    <li><a href="sales.html">Refurbished Sales</a></li>
+                    <li><a href="enquiry.html">Course Enquiry</a></li>
+                    <li><a href="enquiryformsales.html">Hardware Enquiry</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>📍 <strong>Address:</strong> 201, Ambikanagar, Sachin Heights, Ahilyanagar, Maharashtra - 414005</p>
+                <p>📞 <strong>Phone:</strong> <a href="tel:+919422228010">+91 94222 28010</a></p>
+                <p>📸 <strong>Instagram:</strong> <a href="https://instagram.com" target="_blank">@gigabytecomputer</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 1996–2026 Gigabyte Computer | MKCL Authorized Learning Center. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
